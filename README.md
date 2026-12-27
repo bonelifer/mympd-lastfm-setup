@@ -2,6 +2,8 @@
 
 Set up Last.fm scrobbling in [myMPD](https://github.com/jcorporation/myMPD) from one config file.
 
+Part of [MPD Music Tools](https://github.com/bonelifer/mpd-music-tools), a list of related tools for MPD, myMPD and music libraries.
+
 myMPD scrobbles to Last.fm through the `lastfm` script from [mympd-scripts](https://github.com/jcorporation/mympd-scripts/tree/main/last.fm). That script needs script variables, three triggers and a Last.fm session key. `setup-lastfm.py` does all of that for you through myMPD's API, and can save a working setup so you can restore it on a fresh myMPD.
 
 ## Requirements
